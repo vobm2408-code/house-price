@@ -3,8 +3,8 @@ import joblib
 import pandas as pd
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--input", default="/home/chomesh/.jenkins/workspace/predict_price/data/input.csv")
-parser.add_argument("--output", default="home/chomesh/data/predictions.csv")
+parser.add_argument("--input", default="/data/input.csv")
+parser.add_argument("--output", default="/data/predictions.csv")
 parser.add_argument("--model", default="models/model.joblib")
 args = parser.parse_args()
 
